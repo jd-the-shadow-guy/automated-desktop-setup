@@ -22,8 +22,9 @@ It handles system updates, package installation, user onboarding, and basic UFW 
 ## 📦 Usage
 
 ### Prerequisites
-* A fresh Debian or Ubuntu VM or physical system.
-* Internet connectivity.
+- Ubuntu or Debian system  
+- Internet access  
+- Run as root or with `sudo`
 
 ### Execution
 
