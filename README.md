@@ -28,5 +28,5 @@ It handles system updates, package installation, user onboarding, and basic UFW 
 ### Execution
 
 ```bash
-chmod +x desktop_setup.sh
-sudo ./desktop_setup.sh
+chmod +x setup.sh
+sudo ./setup.sh
